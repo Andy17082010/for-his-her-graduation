@@ -1,0 +1,1 @@
+You can edit the images that appear when assembling it as a page, or you can open the page for this repository directly. To edit the images that appear both in the book and in the Coraxo collage, you need to tap the top-left corner 5 times.
